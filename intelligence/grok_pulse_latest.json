@@ -1,1 +1,607 @@
-{"product":"LOCK Pulse","timezone":"America/New_York","generatedAt":"2026-12-02T23:35:02Z","status":"live","completedAt":"2026-12-02T23:35:02Z","nextAtLabel":"7:20 PM ET","inWindow":true,"itemCount":2,"sundayMode":false,"sourceNotes":[{"sourceId":"adam-schefter","source":"Adam Schefter","handle":"AdamSchefter","team":null,"sourceType":"NATIONAL","dateAdded":"2026-12-02T23:35:02Z","grade":"USEFUL","note":"Checked recent posts; Dobbins/Harvey already in prior pass.","at":"2026-12-02T22:51:46Z"},{"sourceId":"tom-pelissero","source":"Tom Pelissero","handle":"TomPelissero","team":null,"sourceType":"NATIONAL","dateAdded":"2026-12-02T23:35:02Z","grade":"USEFUL","note":"Giants waive Haener for Von Miller; not fantasy-relevant.","at":"2026-12-02T23:06:27Z"},{"sourceId":"fantasy-pts-data","source":"Fantasy Points Data","handle":"FantasyPtsData","team":null,"sourceType":"USAGE_DATA","dateAdded":"2026-12-02T23:35:02Z","grade":"LOW","note":"RTs of analytics; no new role/usage for JD players.","at":"2026-12-02T23:28:57Z"},{"sourceId":"jeff-mclane","source":"Jeff McLane","handle":"Jeff_McLane","team":"PHI","sourceType":"BEAT","dateAdded":"2026-12-02T23:35:02Z","grade":"USEFUL","note":"Eagles Wed practice: Shipley limited (foot), Barkley limited (neck), Goedert DNP.","at":"2026-12-02T23:24:24Z"},{"sourceId":"marcel-lj","source":"Marcel Louis-Jacques","handle":"Marcel_LJ","team":"MIA","sourceType":"BEAT","dateAdded":"2026-12-02T23:35:02Z","grade":"NONE","note":"No recent posts in window on Dulcich/practice.","at":null},{"sourceId":"rotoworld","source":"Rotoworld Football","handle":"rotoworld_fb","team":null,"sourceType":"ANALYST","dateAdded":"2026-12-02T23:35:02Z","grade":"USEFUL","note":"Confirmed Shipley/Barkley limited.","at":"2026-12-02T23:29:04Z"}],"items":[{"id":"dulcich-limited-knee","at":"2026-12-02T23:33:38Z","expertId":"mwiggins92","expert":"Laughing Lizards FF news","handle":"mwiggins92","outlet":"Sun Sentinel via","text":"UNCONFIRMED: TE Greg Dulcich (Knee) - Limited in practice Wednesday (via David Furones - Sun Sentinel)","players":["Greg Dulcich"],"playerIds":["greg-dulcich"],"url":"https://x.com/mwiggins92/status/2128271403606581735","kind":"PRACTICE_REPORT","eventId":"dulcich-practice-w13","signal":"LIMITED","priorStatus":"active","newStatus":"limited","why":"Knee; reported limited Wednesday","implication":"Monitor for questionable; JD TE limited risk","opportunity":"Backup TE if out","corroboration":[],"supportingSources":[],"priority":"MEDIUM","sourceType":"BEAT","team":"MIA","relevance":"JD_ROSTER"},{"id":"shipley-limited-foot","at":"2026-12-02T23:24:24Z","expertId":"jeff-mclane","expert":"Jeff McLane","handle":"Jeff_McLane","outlet":"Eagles beat","text":"Eagles Wednesday practice: RB Will Shipley (foot) limited; RB Saquon Barkley (neck) also limited.","players":["Will Shipley","Saquon Barkley"],"playerIds":["will-shipley","saquon-barkley"],"url":"https://x.com/Jeff_McLane/status/2128269080826441899","kind":"PRACTICE_REPORT","eventId":"eagles-rb-practice-w13","signal":"LIMITED","priorStatus":"active","newStatus":"limited","why":"Foot for Shipley, neck for Barkley","implication":"Barkley limited opens possible role for Shipley if out or limited further","opportunity":"Shipley speculative add if Barkley sits","corroboration":["@rotoworld_fb"],"supportingSources":["rotoworld"],"priority":"HIGH","sourceType":"BEAT","team":"PHI","relevance":"WAIVER_TARGET"}]}
+{
+  "product": "LOCK Pulse",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-03T00:09:14.146Z",
+  "status": "live",
+  "completedAt": "2026-12-03T00:09:14.100Z",
+  "nextAtLabel": "8:09 PM ET",
+  "inWindow": true,
+  "itemCount": 14,
+  "items": [
+    {
+      "id": "dobbins-waived-harvey-return-20261202",
+      "at": "2026-12-02T22:51:46Z",
+      "expertId": "adam-schefter",
+      "expert": "Adam Schefter",
+      "handle": "AdamSchefter",
+      "outlet": "ESPN",
+      "text": "Broncos officially waived RB J.K. Dobbins and designated RB RJ Harvey for return from IR; Harvey could be back as early as this week after Dobbins sought a fresh start.",
+      "playerIds": [
+        "rj-harvey",
+        "jk-dobbins"
+      ],
+      "players": [
+        "RJ Harvey",
+        "J.K. Dobbins"
+      ],
+      "url": "https://x.com/AdamSchefter/status/2128260868945444925",
+      "kind": "NFL_FACT",
+      "eventId": "broncos-rb-shakeup-w13",
+      "signal": "WAIVED|RETURN_IR",
+      "priorStatus": "active/IR",
+      "newStatus": "waived/return-designated",
+      "why": "Parting ways confirmed; Harvey practice window opens.",
+      "implication": "Harvey immediate handcuff/lead candidate in DEN backfield; Dobbins free agent.",
+      "opportunity": "carries/role expansion for Harvey",
+      "beneficiaries": [
+        "rj-harvey"
+      ],
+      "corroboration": [
+        "@RapSheet",
+        "https://x.com/AdamSchefter/status/2128259842020155515"
+      ],
+      "supportingSources": [
+        "ian-rapoport"
+      ],
+      "priority": "IMMEDIATE"
+    },
+    {
+      "id": "gainwell-ir-20261202",
+      "at": "2026-12-02T21:01:28Z",
+      "expertId": "adam-schefter",
+      "expert": "Adam Schefter",
+      "handle": "AdamSchefter",
+      "outlet": "ESPN",
+      "text": "Buccaneers placed RB Kenny Gainwell on IR with shoulder injury, sidelining him minimum four weeks; signed Craig Reynolds to PS.",
+      "playerIds": [
+        "kenny-gainwell",
+        "bucky-irving"
+      ],
+      "players": [
+        "Kenny Gainwell",
+        "Bucky Irving"
+      ],
+      "url": "https://x.com/AdamSchefter/status/2128233107824271447",
+      "kind": "INJURY_STATUS",
+      "eventId": "gainwell-ir-w13",
+      "signal": "IR",
+      "priorStatus": "active",
+      "newStatus": "IR",
+      "why": "Shoulder injury confirmed.",
+      "implication": "Bucky Irving clear lead back; elevated work for backups.",
+      "opportunity": "carries/snap share/goal-line for Irving",
+      "beneficiaries": [
+        "bucky-irving"
+      ],
+      "corroboration": [
+        "@RapSheet",
+        "https://x.com/RapSheet/status/2128233624403378212"
+      ],
+      "supportingSources": [
+        "ian-rapoport"
+      ],
+      "priority": "IMMEDIATE"
+    },
+    {
+      "id": "goedert-out-w13-20261202",
+      "at": "2026-12-02T18:34:00Z",
+      "expertId": "ian-rapoport",
+      "expert": "Ian Rapoport",
+      "handle": "RapSheet",
+      "outlet": "NFL Network",
+      "text": "Eagles TE Dallas Goedert (shoulder) will miss Week 13 vs Cardinals; week-to-week, was in sling post-Thanksgiving.",
+      "playerIds": [
+        "dallas-goedert"
+      ],
+      "players": [
+        "Dallas Goedert"
+      ],
+      "url": "https://www.espn.com/nfl/story/_/id/50665830/eagles-te-dallas-goedert-shoulder-vs-cardinals",
+      "kind": "INJURY_STATUS",
+      "eventId": "goedert-out-w13",
+      "signal": "OUT",
+      "priorStatus": "questionable/injured",
+      "newStatus": "OUT",
+      "why": "Shoulder injury from Thanksgiving, confirmed by Rapoport.",
+      "implication": "Zach Ertz/Eli Stowers elevated TE targets/snaps.",
+      "opportunity": "routes/targets for backups",
+      "corroboration": [
+        "@RapSheet"
+      ],
+      "supportingSources": [
+        "adam-schefter"
+      ],
+      "priority": "IMMEDIATE"
+    },
+    {
+      "id": "corum-over-kyren-berry-20261202",
+      "at": "2026-12-02T22:22:00Z",
+      "expertId": "matthew-berry",
+      "expert": "Matthew Berry",
+      "handle": "MatthewBerryTMR",
+      "outlet": "Fantasy Life",
+      "text": "Start Blake Corum over Kyren Williams this week (Corum out-touched 34-16 in W12); still start Kyren. Corum RB12, Kyren RB15 vs KC. Kyren limited (toe).",
+      "playerIds": [
+        "kyren-williams"
+      ],
+      "players": [
+        "Kyren Williams"
+      ],
+      "url": "https://x.com/MatthewBerryTMR/status/2128253374814650838",
+      "kind": "ANALYST_OPINION",
+      "eventId": "rams-rb-split-w13",
+      "signal": "LOVE|UPGRADE",
+      "why": "Recent touch disparity and rankings.",
+      "implication": "Corum preferred flex/start; Kyren still viable but secondary.",
+      "opportunity": "touches/carries split favors Corum",
+      "corroboration": [
+        "practice limited Kyren"
+      ],
+      "supportingSources": [
+        "establish-the-run"
+      ],
+      "priority": "HIGH"
+    },
+    {
+      "id": "bowers-healthy-bye-levitan-20261202",
+      "at": "2026-12-02T22:20:00Z",
+      "expertId": "adam-levitan",
+      "expert": "Adam Levitan",
+      "handle": "adamlevitan",
+      "outlet": "Establish The Run",
+      "text": "Expecting Brock Bowers (ankle) to come out of bye very healthy and ready; easy lower-owned BB difference-maker for Weeks 16-17 vs TEN/at ARZ.",
+      "playerIds": [
+        "brock-bowers"
+      ],
+      "players": [
+        "Brock Bowers"
+      ],
+      "url": "https://x.com/adamlevitan/status/2128252871368126779",
+      "kind": "ANALYST_PROJECTION",
+      "eventId": "bowers-post-bye-health",
+      "signal": "UPGRADE",
+      "priorStatus": "questionable/DNP",
+      "newStatus": "expected-healthy",
+      "why": "Kubiak comments + bye rest; schedule.",
+      "implication": "Hold/start in BB playoffs; volume TE1 upside.",
+      "opportunity": "routes/targets post-bye",
+      "corroboration": [
+        "@ryanmcfadden_"
+      ],
+      "supportingSources": [
+        "establish-the-run"
+      ],
+      "priority": "HIGH"
+    },
+    {
+      "id": "jefferson-volume-hold-levitan-20261202",
+      "at": "2026-12-02T21:25:46Z",
+      "expertId": "adam-levitan",
+      "expert": "Adam Levitan",
+      "handle": "adamlevitan",
+      "outlet": "Establish The Run",
+      "text": "Despite efficiency dip, Justin Jefferson has 36% targets in 3 games with Cousins, high PROE, TDs called back, and playoff schedule DET/WAS/NYJ; still love to have him.",
+      "playerIds": [
+        "justin-jefferson"
+      ],
+      "players": [
+        "Justin Jefferson"
+      ],
+      "url": "https://x.com/adamlevitan/status/2128239224688349442",
+      "kind": "ANALYST_OPINION",
+      "eventId": "jefferson-cousins-volume",
+      "signal": "LOVE|HOLD",
+      "why": "Target share, pass rate over expected, schedule.",
+      "implication": "Strong start/hold through fantasy playoffs despite YPT concerns.",
+      "opportunity": "targets/routes volume",
+      "conflict": "efficiency vs opportunity",
+      "supportingSources": [
+        "establish-the-run"
+      ],
+      "priority": "HIGH"
+    },
+    {
+      "id": "tuten-washington-dnp-20261202",
+      "at": "2026-12-02T21:18:54Z",
+      "expertId": "adam-schefter",
+      "expert": "Adam Schefter",
+      "handle": "AdamSchefter",
+      "outlet": "ESPN",
+      "text": "Jaguars DNPs: RB Bhayshul Tuten (ankle/foot), WR Parker Washington (shoulder), TE Brenton Strange (concussion); multi-week risk noted.",
+      "playerIds": [
+        "bhayshul-tuten",
+        "parker-washington"
+      ],
+      "players": [
+        "Bhayshul Tuten",
+        "Parker Washington"
+      ],
+      "url": "https://x.com/AdamSchefter/status/2128237496631017546",
+      "kind": "INJURY_STATUS",
+      "eventId": "jax-dnps-w13",
+      "signal": "DNP",
+      "priorStatus": "questionable",
+      "newStatus": "DNP/multi-week",
+      "why": "Wednesday practice report.",
+      "implication": "Josh Cameron elevated WR; RB handcuff/backup opportunity.",
+      "opportunity": "targets/carries for replacements",
+      "corroboration": [
+        "ETR team-by-team"
+      ],
+      "supportingSources": [
+        "establish-the-run"
+      ],
+      "priority": "HIGH"
+    },
+    {
+      "id": "nabers-skattebo-dnp-20261202",
+      "at": "2026-12-02T21:15:22Z",
+      "expertId": "adam-schefter",
+      "expert": "Adam Schefter",
+      "handle": "AdamSchefter",
+      "outlet": "ESPN",
+      "text": "Giants DNPs include WR Malik Nabers (heel) and RB Cam Skattebo (calf).",
+      "playerIds": [
+        "malik-nabers",
+        "cam-skattebo"
+      ],
+      "players": [
+        "Malik Nabers",
+        "Cam Skattebo"
+      ],
+      "url": "https://x.com/AdamSchefter/status/2128236605219709306",
+      "kind": "INJURY_STATUS",
+      "eventId": "nyg-dnps-w13",
+      "signal": "DNP",
+      "priorStatus": "active/questionable",
+      "newStatus": "DNP",
+      "why": "Wednesday practice.",
+      "implication": "Monitor for questionable/out; backups elevated if held out.",
+      "opportunity": "routes/targets/carries",
+      "priority": "HIGH"
+    },
+    {
+      "id": "love-window-open-20261202",
+      "at": "2026-12-02T19:33:57Z",
+      "expertId": "ian-rapoport",
+      "expert": "Ian Rapoport",
+      "handle": "RapSheet",
+      "outlet": "NFL Network",
+      "text": "Cardinals first-round RB Jeremiyah Love (ankle) practice window opened this week; hope is return after bye vs Jets.",
+      "playerIds": [
+        "jeremiyah-love"
+      ],
+      "players": [
+        "Jeremiyah Love"
+      ],
+      "url": "https://x.com/RapSheet/status/2128211086570836090",
+      "kind": "INJURY_STATUS",
+      "eventId": "love-window-w13",
+      "signal": "PRACTICE_WINDOW",
+      "priorStatus": "IR/out",
+      "newStatus": "window-open",
+      "why": "LaFleur/Rapoport update.",
+      "implication": "Stash for post-bye role; multi-week upside if healthy.",
+      "opportunity": "carries depth-chart climb",
+      "corroboration": [
+        "NFL.com roundup"
+      ],
+      "supportingSources": [
+        "adam-schefter"
+      ],
+      "priority": "HIGH"
+    },
+    {
+      "id": "purdy-limited-practice-20261202",
+      "at": "2026-12-02T19:24:25Z",
+      "expertId": "adam-schefter",
+      "expert": "Adam Schefter",
+      "handle": "AdamSchefter",
+      "outlet": "ESPN",
+      "text": "49ers QB Brock Purdy (ankle) returned to limited practice; Mac Jones also limited with ankle.",
+      "playerIds": [
+        "brock-purdy"
+      ],
+      "players": [
+        "Brock Purdy"
+      ],
+      "url": "https://x.com/AdamSchefter/status/2128208685109227988",
+      "kind": "INJURY_STATUS",
+      "eventId": "purdy-practice-w13",
+      "signal": "LIMITED",
+      "priorStatus": "inactive/DNP",
+      "newStatus": "limited",
+      "why": "Shanahan confirmed return to practice.",
+      "implication": "Progress toward availability; monitor for full clearance.",
+      "opportunity": "QB snaps if active",
+      "corroboration": [
+        "@RapSheet"
+      ],
+      "supportingSources": [
+        "ian-rapoport"
+      ],
+      "priority": "HIGH"
+    },
+    {
+      "id": "walker-full-good-to-go-20261202",
+      "at": "2026-12-02T18:11:24Z",
+      "expertId": "adam-schefter",
+      "expert": "Adam Schefter",
+      "handle": "AdamSchefter",
+      "outlet": "ESPN",
+      "text": "After missing three games (groin), Chiefs RB Kenneth Walker III has no injury designation and is full/good to go for TNF vs Rams.",
+      "playerIds": [
+        "kenneth-walker"
+      ],
+      "players": [
+        "Kenneth Walker III"
+      ],
+      "url": "https://x.com/AdamSchefter/status/2128190781903294694",
+      "kind": "INJURY_STATUS",
+      "eventId": "walker-active-w13",
+      "signal": "ACTIVE",
+      "priorStatus": "out/injured",
+      "newStatus": "full/no-designation",
+      "why": "Full participation, cleared.",
+      "implication": "Immediate RB1 usage return in favorable spot.",
+      "opportunity": "carries/routes/red-zone",
+      "corroboration": [
+        "practice reports"
+      ],
+      "supportingSources": [
+        "ian-rapoport"
+      ],
+      "priority": "HIGH"
+    },
+    {
+      "id": "shough-few-weeks-20261202",
+      "at": "2026-12-02T21:27:16Z",
+      "expertId": "ian-rapoport",
+      "expert": "Ian Rapoport",
+      "handle": "RapSheet",
+      "outlet": "NFL Network",
+      "text": "Saints QB Tyler Shough (AC joint sprain) out a few weeks; plan to avoid IR and monitor response for possible earlier return.",
+      "playerIds": [],
+      "players": [],
+      "url": "https://x.com/RapSheet/status/2128239599914746211",
+      "kind": "INJURY_STATUS",
+      "eventId": "shough-out-w13",
+      "signal": "OUT",
+      "priorStatus": "injured",
+      "newStatus": "few-weeks/no-IR",
+      "why": "Coach Moore description.",
+      "implication": "Backup QB streamer opportunity short-term.",
+      "corroboration": [
+        "@AdamSchefter"
+      ],
+      "supportingSources": [
+        "adam-schefter"
+      ],
+      "priority": "NORMAL"
+    },
+    {
+      "id": "judkins-close-out-berry-20261202",
+      "at": "2026-12-02T21:25:00Z",
+      "expertId": "matthew-berry",
+      "expert": "Matthew Berry",
+      "handle": "MatthewBerryTMR",
+      "outlet": "Fantasy Life",
+      "text": "Closing out Quinshon Judkins after Love last week: four straight under 40 rush yards, single-digit FP without TD; RB27 vs CIN.",
+      "playerIds": [
+        "quinshon-judkins"
+      ],
+      "players": [
+        "Quinshon Judkins"
+      ],
+      "url": "https://x.com/MatthewBerryTMR/status/2128239030290542603",
+      "kind": "ANALYST_OPINION",
+      "eventId": "judkins-fade-w13",
+      "signal": "HATE|DOWNGRADE",
+      "priorStatus": "LOVE",
+      "newStatus": "CLOSE-OUT",
+      "why": "Sustained low volume/efficiency.",
+      "implication": "Sit/fade in most formats this week.",
+      "opportunity": "low carries/volume risk",
+      "priority": "NORMAL"
+    },
+    {
+      "id": "allen-start-berry-20261202",
+      "at": "2026-12-02T20:04:05Z",
+      "expertId": "matthew-berry",
+      "expert": "Matthew Berry",
+      "handle": "MatthewBerryTMR",
+      "outlet": "Fantasy Life",
+      "text": "Josh Allen QB23 in FP/G since W9 but still starting him; top-5 QB this week vs NE, keeping it open.",
+      "playerIds": [
+        "josh-allen"
+      ],
+      "players": [
+        "Josh Allen"
+      ],
+      "url": "https://x.com/MatthewBerryTMR/status/2128218668219703750",
+      "kind": "ANALYST_OPINION",
+      "eventId": "allen-start-w13",
+      "signal": "LOVE|START",
+      "why": "Matchup strength overrides recent per-game.",
+      "implication": "Must-start QB1 despite recent efficiency.",
+      "opportunity": "pass/rush volume vs NE",
+      "conflict": "recent FP/G",
+      "priority": "NORMAL"
+    }
+  ],
+  "sundayMode": false,
+  "sourceNotes": [
+    {
+      "sourceId": "adam-schefter",
+      "source": "Adam Schefter",
+      "grade": "USEFUL",
+      "note": "High-conf roster/injury facts: Dobbins waived + Harvey IR return; Gainwell IR; Walker cleared; Purdy/Mac limited; JAX/NYG DNPs (Tuten/Washington/Nabers/Skattebo); Purdy practice. Strong primary sourcing.",
+      "at": "2026-12-02T23:00:00Z"
+    },
+    {
+      "sourceId": "ian-rapoport",
+      "source": "Ian Rapoport",
+      "grade": "USEFUL",
+      "note": "Corroborates Gainwell IR, Shough few weeks/no IR, Dobbins/Harvey, Purdy practice, Love window, Goedert OUT week-to-week shoulder, Von Miller claim. Excellent injury alignment.",
+      "at": "2026-12-02T23:00:00Z"
+    },
+    {
+      "sourceId": "adam-levitan",
+      "source": "Adam Levitan",
+      "grade": "USEFUL",
+      "note": "Player-specific: Bowers healthy post-bye BB upside + schedule; Jefferson high target share/PROE/schedule hold despite efficiency. Limited other takes in window.",
+      "at": "2026-12-02T23:00:00Z"
+    },
+    {
+      "sourceId": "establish-the-run",
+      "source": "Establish The Run",
+      "grade": "USEFUL",
+      "note": "Team-by-team: Tuten/Washington multi-week risk, Loveland W2W; waiver wire (paywalled) injury beneficiaries; Snaps/Pace and Silva matchups (Corum notes); ROS Qs.",
+      "at": "2026-12-02T23:00:00Z"
+    },
+    {
+      "sourceId": "matthew-berry",
+      "source": "Matthew Berry",
+      "grade": "USEFUL",
+      "note": "Per-player Love/Hate: close Judkins volume fade; start Allen matchup; Corum>Kyren touches but start both; prior Deebo contingency Keenan, Coker risk.",
+      "at": "2026-12-02T23:00:00Z"
+    },
+    {
+      "sourceId": "adam-levitan",
+      "source": "Adam Levitan",
+      "grade": "USEFUL",
+      "note": "Player-specific: positive Jefferson volume/PROE/schedule hold; Bowers healthy post-bye BB upside with schedule. Limited other takes.",
+      "at": "2026-12-02T22:20:00Z"
+    },
+    {
+      "sourceId": "establish-the-run",
+      "source": "Establish The Run",
+      "grade": "USEFUL",
+      "note": "Team-by-team: Tuten/Washington multi-week risk, Loveland W2W, Watson season-ending; waiver wire (paywalled) injury beneficiaries; ROS Qs.",
+      "at": "2026-12-02T04:24:28Z"
+    },
+    {
+      "sourceId": "matthew-berry",
+      "source": "Matthew Berry",
+      "grade": "USEFUL",
+      "note": "Per-player Love/Hate: close Judkins volume fade; start Allen matchup; Corum>Kyren touches but start both; prior Deebo contingency Keenan, Coker risk, Cam Ward waiver.",
+      "at": "2026-12-02T22:22:00Z"
+    },
+    {
+      "sourceId": "adam-schefter",
+      "source": "Adam Schefter",
+      "grade": "USEFUL",
+      "note": "High-conf facts: Dobbins waived + Harvey return IR; Gainwell IR; Tuten/Washington/Strange/Nabers/Skattebo DNPs; Walker full/off report; Purdy limited; Kyren notes.",
+      "at": "2026-12-02T22:51:46Z"
+    },
+    {
+      "sourceId": "ian-rapoport",
+      "source": "Ian Rapoport",
+      "grade": "USEFUL",
+      "note": "Corroborates Gainwell IR, Shough few weeks/no IR, Dobbins/Harvey, Purdy practice, Von Miller claim; strong injury/roster alignment.",
+      "at": "2026-12-02T22:00:31Z"
+    },
+    {
+      "sourceId": "adam-levitan",
+      "source": "Adam Levitan",
+      "grade": "USEFUL",
+      "note": "Player-specific positive on Jefferson target share/PROE/schedule despite efficiency concerns; actionable hold/start signal. Limited other player takes in window.",
+      "at": "2026-12-02T21:25:46Z"
+    },
+    {
+      "sourceId": "establish-the-run",
+      "source": "Establish The Run",
+      "grade": "USEFUL",
+      "note": "Team-by-team highlights multi-week risk Tuten/Washington, Loveland W2W, Watson season-ending; waiver wire post (paywalled) with injury beneficiaries; ROS rankings Qs open.",
+      "at": "2026-12-02T04:24:28Z"
+    },
+    {
+      "sourceId": "matthew-berry",
+      "source": "Matthew Berry",
+      "grade": "USEFUL",
+      "note": "Per-player Love/Hate: close-out Judkins (volume fade), start Allen (matchup), prior Coker risk/reward and Cam Ward waiver note; Deebo contingency Keenan.",
+      "at": "2026-12-02T21:25:00Z"
+    },
+    {
+      "sourceId": "adam-schefter",
+      "source": "Adam Schefter",
+      "grade": "USEFUL",
+      "note": "High-conf facts: Gainwell IR, Tuten/Washington/Strange/Nabers/Skattebo DNPs, Dobbins parting + Harvey return, Purdy limited practice, Kyren/Higbee clear, Shough/Rattler, Mullens signing.",
+      "at": "2026-12-02T21:18:54Z"
+    },
+    {
+      "sourceId": "ian-rapoport",
+      "source": "Ian Rapoport",
+      "grade": "USEFUL",
+      "note": "Corroborates Gainwell IR, Shough few weeks/Rattler, Dobbins move, Purdy practice, Love practice window; strong alignment on injuries/roster.",
+      "at": "2026-12-02T21:27:16Z"
+    },
+    {
+      "sourceId": "adam-levitan",
+      "source": "Adam Levitan",
+      "grade": "USEFUL",
+      "note": "Player-specific Etienne snaps/routes caution + carry floor and playoff schedule ARZ/ATL; projections live for Thanksgiving/GB-LAR and Best Ball ranks; core usage takeaways actionable.",
+      "at": "2026-11-25T19:50:24Z"
+    },
+    {
+      "sourceId": "establish-the-run",
+      "source": "Establish The Run",
+      "grade": "USEFUL",
+      "note": "Week 12 preview: Puka/Ferguson season-ending, Colts Jones cut/AR start, Tuten injury resurfaces; waiver wire, Thanksgiving shows/projections/Thorman snaps-pace, DFS GPP/Johnson workhorse with Walker out; Silva Corum>Kyren toe note.",
+      "at": "2026-11-25T00:15:22Z"
+    },
+    {
+      "sourceId": "matthew-berry",
+      "source": "Matthew Berry",
+      "grade": "USEFUL",
+      "note": "LOVE Bucky Irving vs CAR (elite PPG since W5 behind only Gibbs/CMC); HATE Bo Nix outside top 20 (run-heavy vs PIT, limited rush). Per-player Love/Hate from Pregame/Happy Hour.",
+      "at": "2026-11-25T22:25:00Z"
+    },
+    {
+      "sourceId": "adam-schefter",
+      "source": "Adam Schefter",
+      "grade": "USEFUL",
+      "note": "High-conf injury facts: Walker OUT groin TNF; Tuten DNP foot/ankle; Purdy DNP ankle day-to-day; Watson OUT concussion (in-game); Higbee OUT chest; Parsons active; Puka season details prior.",
+      "at": "2026-11-26T03:46:23Z"
+    },
+    {
+      "sourceId": "ian-rapoport",
+      "source": "Ian Rapoport",
+      "grade": "USEFUL",
+      "note": "Walker OUT align; Parsons active/return; Purdy DNP day-to-day corroboration; Watson OUT concussion; Kincaid/status reports; roster/injury strong alignment with Schefter.",
+      "at": "2026-11-26T03:07:02Z"
+    },
+    {
+      "sourceId": "adam-levitan",
+      "source": "Adam Levitan",
+      "grade": "USEFUL",
+      "note": "Player-specific Etienne snaps/routes caution + carry floor and playoff schedule ARZ/ATL; projections live for Thanksgiving/GB-LAR and Best Ball ranks; sale/promos but core usage takeaways actionable.",
+      "at": "2026-11-25T19:50:24Z"
+    },
+    {
+      "sourceId": "establish-the-run",
+      "source": "Establish The Run",
+      "grade": "USEFUL",
+      "note": "Week 12 preview highlights: Puka/Ferguson season-ending, Colts Jones cut/AR start, Tuten injury resurfaces; waiver wire (paywalled), Thanksgiving shows/projections/Thorman snaps-pace; DFS GPP content.",
+      "at": "2026-11-25T00:15:22Z"
+    },
+    {
+      "sourceId": "matthew-berry",
+      "source": "Matthew Berry",
+      "grade": "USEFUL",
+      "note": "10 Facts per-player usage: Henry targets up w/ Brissett LOVE floor; Smith 57% share; McConkey return share; Warren/Swift role drops DOWNGRADE; McBride volume but low aDOT; Egbuka efficiency fade; plus LOVE Bucky vs CAR and HATE Nix outside ",
+      "at": "2026-11-25T15:00:00Z"
+    },
+    {
+      "sourceId": "adam-schefter",
+      "source": "Adam Schefter",
+      "grade": "USEFUL",
+      "note": "High-conf injury facts: Walker OUT groin TNF (Johnson starts); Tuten DNP foot/ankle; Purdy DNP ankle day-to-day; Parsons active; Watson OUT concussion (in-game); Higbee OUT chest; roster moves.",
+      "at": "2026-11-26T03:46:23Z"
+    }
+  ],
+  "mirroredAt": "2026-12-03T00:09:14.945Z",
+  "sourceEndpoint": "https://trail-sunny-orchid-ember.grok.me/api/pulse",
+  "sourceCompletedAt": "2026-12-03T00:09:14.100Z",
+  "sourceStatus": "live"
+}
