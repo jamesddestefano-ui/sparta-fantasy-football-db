@@ -2,24 +2,24 @@
 
 _Intelligence for the Brain, not a recorded recommendation. Waiver availability is **unconfirmed** until checked on Yahoo._
 
-FAAB: **$9** (min bid $1) · FantasyPros pulled 2026-12-08T19:49:07+00:00 · roster as of 2026-11-04T11:21:53-05:00
+FAAB: **$9** (min bid $1) · FantasyPros pulled 2026-12-09T00:01:09+00:00 · roster as of 2026-11-04T11:21:53-05:00
 
 ## Lineup
 
 | Slot | Player | Proj (PPR) | Week rank |
 |---|---|---|---|
-| QB | Sam Darnold | 15.15 | 19 |
-| RB | Bijan Robinson | 18.86 | 11 |
-| RB | Breece Hall | 12.48 | 47 |
-| WR | Jaxon Smith-Njigba | 21.28 | 2 |
+| QB | Sam Darnold | 15.2 | 19 |
+| RB | Bijan Robinson | 18.84 | 11 |
+| RB | Breece Hall | 12.49 | 45 |
+| WR | Jaxon Smith-Njigba | 21.34 | 2 |
 | WR | Tetairoa McMillan | 15.01 | 28 |
-| TE | Mike Gesicki | 6.79 | 109 |
-| W/R/T | Dylan Sampson | 8.51 | 88 |
-| W/R/T | Devaughn Vele | 8.36 | 81 |
+| TE | Mike Gesicki | 6.66 | 112 |
+| W/R/T | Dylan Sampson | 8.59 | 90 |
+| W/R/T | Devaughn Vele | 8.34 | 87 |
 | K | Evan McPherson | 7.37 | 11 |
 | DEF | Saints | 5.95 | 28 |
 
-Projected: current starters **115.32** → suggested **119.76**
+Projected: current starters **115.34** → suggested **119.79**
 Changes: start Breece Hall, Sam Darnold; bench Braelon Allen, Geno Smith
 
 ## Waiver targets
