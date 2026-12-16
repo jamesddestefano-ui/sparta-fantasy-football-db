@@ -1,1 +1,1 @@
-$(cat /tmp/pulse/new_history.jsonl)
+$(python3 -c 'print(open("/tmp/pulse/new_history.jsonl").read(), end="")')
