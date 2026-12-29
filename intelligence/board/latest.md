@@ -1,56 +1,56 @@
-# Sparta Week 16 board — JD
+# Sparta Week 17 board — JD
 
 _Intelligence for the Brain, not a recorded recommendation. Waiver availability is **unconfirmed** until checked on Yahoo._
 
-FAAB: **$9** (min bid $1) · FantasyPros pulled 2026-12-26T13:11:19+00:00 · roster as of 2026-11-04T11:21:53-05:00
+FAAB: **$9** (min bid $1) · FantasyPros pulled 2026-12-29T13:15:06+00:00 · roster as of 2026-11-04T11:21:53-05:00
 
 ## Lineup
 
 | Slot | Player | Proj (PPR) | Week rank |
 |---|---|---|---|
-| QB | Geno Smith | 15.63 | 25 |
-| RB | Emanuel Wilson | 12.52 | 50 |
-| RB | Brian Robinson Jr. | 12.32 | 75 |
-| WR | Jaxon Smith-Njigba | 21.27 | 3 |
-| WR | Tetairoa McMillan | 15.44 | 23 |
-| TE | Greg Dulcich | 7.54 | 130 |
-| W/R/T | Breece Hall | 11.83 | 66 |
-| W/R/T | Braelon Allen | 11.39 | 57 |
-| K | Evan McPherson | 8.99 | 3 |
-| DEF | Saints | 7.07 | 4 |
+| QB | Sam Darnold | 15.62 | 18 |
+| RB | Bijan Robinson | 19.8 | 158 |
+| RB | Breece Hall | 11.17 | 86 |
+| WR | Jaxon Smith-Njigba | 22.98 | 2 |
+| WR | Tetairoa McMillan | 14.74 | 24 |
+| TE | Mike Gesicki | 7.23 | 116 |
+| W/R/T | Braelon Allen | 10.56 | 49 |
+| W/R/T | Emanuel Wilson | 9.62 | 113 |
+| K | Evan McPherson | 8.9 | 3 |
+| DEF | Saints | 6.39 | 6 |
 
-Projected: current starters **103.91** → suggested **124.0**
-Changes: start Breece Hall, Brian Robinson Jr., Emanuel Wilson, Greg Dulcich; bench Bijan Robinson, Devaughn Vele, Dylan Sampson, Mike Gesicki
+Projected: current starters **115.72** → suggested **127.01**
+Changes: start Breece Hall, Emanuel Wilson, Sam Darnold; bench Devaughn Vele, Dylan Sampson, Geno Smith
 
 ## Waiver targets
 
 | Pri | Player | Pos | FP waiver # | ROS rank | Yahoo % | Replaces | In Sparta |
 |---|---|---|---|---|---|---|---|
-| HIGH | Harrison Wallace III (ARI) | WR | 1 | 103 | 53% | Devaughn Vele | verify |
-| HIGH | Justice Hill (BAL) | RB | 5 | 128 | 39% | Brian Robinson Jr. | verify |
-| HIGH | Sean Tucker (TB) | RB | 11 | 92 | 87% | Brian Robinson Jr. | verify |
-| HIGH | Ted Hurst III (TB) | WR | 14 | 69 | 15% | Devaughn Vele | verify (likely free) |
-| HIGH | Audric Estime (NO) | RB | 17 | 142 | 20% | Brian Robinson Jr. | verify (likely free) |
-| HIGH | Konata Mumpfield (LAR) | WR | 20 | 79 | 51% | Devaughn Vele | verify |
-| HIGH | Pat Bryant (DEN) | WR | — | 45 | 81% | Devaughn Vele | verify |
-| HIGH | RJ Harvey (DEN) | RB | — | 73 | 71% | Brian Robinson Jr. | verify |
-| MEDIUM | Tommy Tremble (CAR) | TE | 8 | 112 | 45% | Greg Dulcich | verify |
-| MEDIUM | Tank Bigsby (PHI) | RB | 12 | 151 | 35% | Brian Robinson Jr. | verify |
-| MEDIUM | Tank Dell (HOU) | WR | 15 | 101 | 25% | Devaughn Vele | verify (likely free) |
-| MEDIUM | Cade Otton (TB) | TE | 16 | 100 | 24% | Greg Dulcich | ON_WAIVERS_YAHOO_CONFIRMED |
-| MEDIUM | Jonathon Brooks (CAR) | RB | — | 144 | 27% | Brian Robinson Jr. | verify (likely free) |
-| MEDIUM | Tyrone Tracy Jr. (NYG) | RB | — | 158 | 12% | Brian Robinson Jr. | verify (likely free) |
-| MEDIUM | Jaylen Wright (MIA) | RB | — | 163 | 9% | Brian Robinson Jr. | verify (likely free) |
-| MEDIUM | Austin Ekeler (WAS) | RB | — | 164 | 17% | Brian Robinson Jr. | verify (likely free) |
-| MEDIUM | Sione Vaki (DET) | RB | — | 166 | 19% | Brian Robinson Jr. | verify (likely free) |
-| MEDIUM | Fernando Mendoza (LV) | QB | — | — | 61% | Sam Darnold | verify |
-| MEDIUM | Cam Ward (TEN) | QB | — | — | 79% | Sam Darnold | verify |
-| MEDIUM | Anthony Richardson Sr. (IND) | QB | — | — | 42% | Sam Darnold | verify |
-| LOW | Xavier Restrepo (TEN) | WR | 13 | 193 | 19% | Devaughn Vele | verify (likely free) |
-| LOW | Gunnar Helm (TEN) | TE | 18 | 125 | 11% | Greg Dulcich | verify (likely free) |
-| LOW | Raheim Sanders (CLE) | RB | 19 | 174 | 22% | Brian Robinson Jr. | verify (likely free) |
-| LOW | Chris Bell (MIA) | WR | — | 115 | 1% | Devaughn Vele | verify (likely free) |
-| LOW | AJ Barner (SEA) | TE | — | 118 | 29% | Greg Dulcich | ON_WAIVERS_YAHOO_CONFIRMED |
+| HIGH | Justice Hill (BAL) | RB | 2 | 83 | 39% | Brian Robinson Jr. | verify |
+| HIGH | Audric Estime (NO) | RB | 8 | 110 | 21% | Brian Robinson Jr. | verify (likely free) |
+| HIGH | Konata Mumpfield (LAR) | WR | 9 | 63 | 50% | Devaughn Vele | verify |
+| HIGH | Tank Bigsby (PHI) | RB | 10 | 126 | 34% | Brian Robinson Jr. | verify |
+| HIGH | Tyrone Tracy Jr. (NYG) | RB | 16 | 148 | 14% | Brian Robinson Jr. | verify (likely free) |
+| HIGH | Pat Bryant (DEN) | WR | — | 33 | 81% | Devaughn Vele | verify |
+| HIGH | Sean Tucker (TB) | RB | — | 44 | 88% | Brian Robinson Jr. | verify |
+| HIGH | Ted Hurst III (TB) | WR | — | 70 | 15% | Devaughn Vele | verify (likely free) |
+| HIGH | RJ Harvey (DEN) | RB | — | 91 | 71% | Brian Robinson Jr. | verify |
+| HIGH | Jonathon Brooks (CAR) | RB | — | 149 | 27% | Brian Robinson Jr. | verify (likely free) |
+| MEDIUM | Harrison Wallace III (ARI) | WR | 7 | 130 | 54% | Devaughn Vele | verify |
+| MEDIUM | Colby Parkinson (LAR) | TE | 11 | 134 | 5% | Greg Dulcich | verify (likely free) |
+| MEDIUM | AJ Barner (SEA) | TE | 12 | 117 | 29% | Greg Dulcich | ON_WAIVERS_YAHOO_CONFIRMED |
+| MEDIUM | Ja'Kobi Lane (BAL) | WR | 14 | 96 | 4% | Devaughn Vele | verify (likely free) |
+| MEDIUM | Tommy Tremble (CAR) | TE | — | 102 | 45% | Greg Dulcich | verify |
+| MEDIUM | Cade Otton (TB) | TE | — | 109 | 23% | Greg Dulcich | ON_WAIVERS_YAHOO_CONFIRMED |
+| MEDIUM | Jaylen Wright (MIA) | RB | — | 173 | 9% | Brian Robinson Jr. | verify (likely free) |
+| MEDIUM | Fernando Mendoza (LV) | QB | — | — | 63% | Geno Smith | verify |
+| LOW | Savion Williams (GB) | WR | 13 | 177 | 1% | Devaughn Vele | verify (likely free) |
+| LOW | Tank Dell (HOU) | WR | — | 116 | 25% | Devaughn Vele | verify (likely free) |
+| LOW | Gunnar Helm (TEN) | TE | — | 121 | 12% | Greg Dulcich | verify (likely free) |
+| LOW | Eli Raridon (NE) | TE | — | 132 | 3% | Greg Dulcich | verify (likely free) |
+| LOW | Austin Ekeler (WAS) | RB | — | 178 | 16% | Brian Robinson Jr. | verify (likely free) |
+| LOW | Sione Vaki (DET) | RB | — | 180 | 19% | Brian Robinson Jr. | verify (likely free) |
+| LOW | Will Shipley (PHI) | RB | — | 188 | 5% | Brian Robinson Jr. | verify (likely free) |
 
 ## Roster notes
 
