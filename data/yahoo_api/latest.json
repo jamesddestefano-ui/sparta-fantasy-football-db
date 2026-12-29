@@ -7,8 +7,8 @@
   "season": 2026,
   "current_week": 16,
   "coverage_week": 16,
-  "check_id": "sparta-yahoo-api-20261228-1511",
-  "observed_at": "2026-12-28T15:11:53-05:00",
+  "check_id": "sparta-yahoo-api-20261228-1943",
+  "observed_at": "2026-12-28T19:43:19-05:00",
   "completed": true,
   "source": "Yahoo Fantasy API v2 (OAuth, read-only) via scripts/yahoo_sync.py",
   "mutations": false,
@@ -1870,9 +1870,9 @@
             "RB",
             "W/R/T"
           ],
-          "status": "",
-          "status_full": null,
-          "injury_note": null,
+          "status": "Q",
+          "status_full": "Questionable",
+          "injury_note": "Knee",
           "bye_week": 6,
           "slot": "W/R/T",
           "percent_owned": null,
@@ -2685,9 +2685,9 @@
             "WR",
             "W/R/T"
           ],
-          "status": "Q",
-          "status_full": "Questionable",
-          "injury_note": "Ribs",
+          "status": "",
+          "status_full": null,
+          "injury_note": null,
           "bye_week": 6,
           "slot": "W/R/T",
           "percent_owned": null,
@@ -2794,28 +2794,6 @@
           "position": "QB",
           "eligible_positions": [
             "QB"
-          ],
-          "status": "",
-          "status_full": null,
-          "injury_note": null,
-          "bye_week": 6,
-          "slot": "BN",
-          "percent_owned": null,
-          "ownership_type": null,
-          "owner_team_key": null,
-          "waiver_date": null,
-          "points": null,
-          "points_week": null
-        },
-        {
-          "player_key": "470.p.41865",
-          "player_id": 41865,
-          "name": "Isaac TeSlaa",
-          "nfl_team": "Det",
-          "position": "WR",
-          "eligible_positions": [
-            "WR",
-            "W/R/T"
           ],
           "status": "",
           "status_full": null,
@@ -3497,12 +3475,11 @@
           "position": "RB",
           "eligible_positions": [
             "RB",
-            "W/R/T",
-            "IR"
+            "W/R/T"
           ],
-          "status": "O",
-          "status_full": "Out",
-          "injury_note": "Ankle",
+          "status": "",
+          "status_full": null,
+          "injury_note": null,
           "bye_week": 6,
           "slot": "W/R/T",
           "percent_owned": null,
@@ -4953,7 +4930,7 @@
           "team_key": "470.l.102586.t.1",
           "name": "SHOWSTOPPERS",
           "points": 103.48,
-          "projected_points": 151.2,
+          "projected_points": 151.16,
           "win_probability": 0.9,
           "code": "BE"
         },
@@ -4977,8 +4954,8 @@
           "team_key": "470.l.102586.t.2",
           "name": "CLIN-TON POR-TIS",
           "points": 72.64,
-          "projected_points": 121.75,
-          "win_probability": 0.04,
+          "projected_points": 122.34,
+          "win_probability": 0.06,
           "code": "MC"
         },
         {
@@ -4986,7 +4963,7 @@
           "name": "Brown Rice & Kraft",
           "points": 111.46,
           "projected_points": 95.14,
-          "win_probability": 0.96,
+          "win_probability": 0.94,
           "code": "ME"
         }
       ]
@@ -5001,16 +4978,16 @@
           "team_key": "470.l.102586.t.3",
           "name": "FOCUS",
           "points": 101.24,
-          "projected_points": 149.94,
-          "win_probability": 0.38,
+          "projected_points": 150.71,
+          "win_probability": 0.39,
           "code": "VV"
         },
         {
           "team_key": "470.l.102586.t.7",
           "name": "AMON A ROLL",
           "points": 95.7,
-          "projected_points": 158.27,
-          "win_probability": 0.62,
+          "projected_points": 158.25,
+          "win_probability": 0.61,
           "code": "ANT"
         }
       ]
@@ -5025,7 +5002,7 @@
           "team_key": "470.l.102586.t.4",
           "name": "“Busted Ass Lucky”- Mr. U",
           "points": 125.5,
-          "projected_points": 126.28,
+          "projected_points": 126.34,
           "win_probability": 0.96,
           "code": "TM"
         },
@@ -5089,6 +5066,21 @@
     }
   ],
   "transactions": [
+    {
+      "timestamp_et": "2026-12-28 18:59",
+      "calendar_day_et": "2026-12-28",
+      "yahoo_transaction_key": "470.l.102586.tr.527",
+      "league": "102586",
+      "yahoo_league_id": "102586",
+      "team": "ANT",
+      "team_name": "AMON A ROLL",
+      "action": "DROP",
+      "added": null,
+      "dropped": "Isaac TeSlaa",
+      "faab_bid": null,
+      "via": null,
+      "semantic_key": "102586|ANT|DROP||Isaac TeSlaa|2026-12-28"
+    },
     {
       "timestamp_et": "2026-12-25 23:23",
       "calendar_day_et": "2026-12-25",
@@ -10862,10 +10854,11 @@
         "nfl_team": "Mia",
         "position": "QB",
         "eligible_positions": [
-          "QB"
+          "QB",
+          "IR"
         ],
-        "status": "Q",
-        "status_full": "Questionable",
+        "status": "O",
+        "status_full": "Out",
         "injury_note": "Groin",
         "bye_week": 6,
         "slot": null,
@@ -10907,8 +10900,8 @@
         "eligible_positions": [
           "QB"
         ],
-        "status": "",
-        "status_full": null,
+        "status": "NA",
+        "status_full": "Inactive: Coach's Decision or Not on Roster",
         "injury_note": null,
         "bye_week": 11,
         "slot": null,
@@ -12633,7 +12626,7 @@
         "injury_note": null,
         "bye_week": 8,
         "slot": null,
-        "percent_owned": 23.0,
+        "percent_owned": 24.0,
         "ownership_type": "freeagents",
         "owner_team_key": null,
         "waiver_date": null,
@@ -13307,6 +13300,28 @@
         "points_week": null
       },
       {
+        "player_key": "470.p.41865",
+        "player_id": 41865,
+        "name": "Isaac TeSlaa",
+        "nfl_team": "Det",
+        "position": "WR",
+        "eligible_positions": [
+          "WR",
+          "W/R/T"
+        ],
+        "status": "NA",
+        "status_full": "Inactive: Coach's Decision or Not on Roster",
+        "injury_note": "Coach's Decision",
+        "bye_week": 6,
+        "slot": null,
+        "percent_owned": 8.0,
+        "ownership_type": "waivers",
+        "owner_team_key": null,
+        "waiver_date": "2026-12-30",
+        "points": null,
+        "points_week": null
+      },
+      {
         "player_key": "470.p.42812",
         "player_id": 42812,
         "name": "Barion Brown",
@@ -13458,28 +13473,6 @@
         "bye_week": 14,
         "slot": null,
         "percent_owned": 2.0,
-        "ownership_type": "waivers",
-        "owner_team_key": null,
-        "waiver_date": "2026-12-30",
-        "points": null,
-        "points_week": null
-      },
-      {
-        "player_key": "470.p.41843",
-        "player_id": 41843,
-        "name": "Jack Bech",
-        "nfl_team": "LV",
-        "position": "WR",
-        "eligible_positions": [
-          "WR",
-          "W/R/T"
-        ],
-        "status": "",
-        "status_full": null,
-        "injury_note": null,
-        "bye_week": 13,
-        "slot": null,
-        "percent_owned": 1.0,
         "ownership_type": "waivers",
         "owner_team_key": null,
         "waiver_date": "2026-12-30",
@@ -13676,9 +13669,9 @@
           "TE",
           "W/R/T"
         ],
-        "status": "",
-        "status_full": null,
-        "injury_note": null,
+        "status": "Q",
+        "status_full": "Questionable",
+        "injury_note": "Hip",
         "bye_week": 11,
         "slot": null,
         "percent_owned": 5.0,
@@ -14242,9 +14235,9 @@
         "eligible_positions": [
           "K"
         ],
-        "status": "",
-        "status_full": null,
-        "injury_note": null,
+        "status": "NA",
+        "status_full": "Inactive: Coach's Decision or Not on Roster",
+        "injury_note": "Coach's Decision",
         "bye_week": 8,
         "slot": null,
         "percent_owned": 5.0,
